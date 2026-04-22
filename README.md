@@ -19,4 +19,4 @@ Una galería visual y responsive creada con **HTML5** y **CSS3**, diseñada para
 ---
 
 ## 🚀 Demo
-🔗 Ver página en vivo: [GitHub Pages](https://angelajasso.github.io/gallery-css/index.html)
+🔗 Ver página en vivo: [GitHub Pages](https://angelajasso.github.io/gallery-css/)
